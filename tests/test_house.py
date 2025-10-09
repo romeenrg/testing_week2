@@ -14,7 +14,6 @@ def test_change_colour():
 def test_same_colour_in_repaint():
     house = House(33,'white')
     
-
     with pytest.raises(Exception) as e:
         house.repaint('white')
     
